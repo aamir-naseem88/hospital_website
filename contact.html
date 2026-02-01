@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <title>Project</title>
+  </head>
+  <body style="background-color: transparent;">
+<div class="hero-form">
+    <form action="">
+              <h4>Shedule an Appointment</h4>
+              <p>
+                Please fill out the form to book an appointment with our expert
+                doctor.
+              </p>
+              <input type="text" placeholder="Your Name" /><br />
+              <input type="number" placeholder="Phone Number" /><br />
+              <select id="doctor" name="doctor">
+                <option value="">Intrested In</option>
+                <option value="dr-smith">Cardiology</option>
+                <option value="dr-johnson">Radiology</option>
+                <option value="dr-williams">Routine Checkup</option>
+                <option value="dr-brown">Operation</option></select
+              ><br />
+              <input type="date" id="date" name="date" required /><br />
+              <textarea
+                id="message"
+                name="message"
+                placeholder="Message"
+                rows="4"
+              ></textarea
+              ><br />
+              <div class="btn-appointment-container">
+                <button class="btn-primary btn-appointment">
+                  <i class="fas fa-calendar-alt"></i> Book Appointment
+                </button>
+              </div>
+            </form>
+</div>
+            
+
+        <script src="scripts.js"></script>
+  </body>
+</html>
